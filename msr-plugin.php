@@ -27,7 +27,7 @@ if (!defined('MSR_PLUGIN_DIR_URL')) {
     define('MSR_PLUGIN_DIR_URL', plugin_dir_url(__FILE__));
 }
 if (!defined('MSR_PLUGIN_DB_VERSION')) {
-    define('MSR_PLUGIN_DB_VERSION', '1.0.1');
+    define('MSR_PLUGIN_DB_VERSION', '1.0.2');
 }
 
 require_once MSR_PLUGIN_DIR_PATH . 'inc/db.php';
