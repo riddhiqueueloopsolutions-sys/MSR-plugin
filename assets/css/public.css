@@ -1,0 +1,51 @@
+.msr-voting-buttons {
+    display: flex;
+    gap: 12px;
+}
+.msr-github-card {
+    max-width: 320px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    font-family: Arial, sans-serif;
+}
+
+.msr-github-card img {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.msr-github-card h3 {
+    margin: 5px 0;
+}
+
+.msr-github-card .username {
+    color: #666;
+    font-size: 14px;
+}
+
+.msr-github-card .bio {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.msr-github-card .stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.msr-github-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #24292e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
